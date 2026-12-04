@@ -4,6 +4,7 @@ Wait for a page's [WebMCP](https://github.com/webmachinelearning/webmcp) tools t
 single-page apps without answering early.
 
 [![CI](https://github.com/Axelima/webmcp-settle/actions/workflows/ci.yml/badge.svg)](https://github.com/Axelima/webmcp-settle/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/webmcp-settle.svg)](https://www.npmjs.com/package/webmcp-settle)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Two small pieces, no dependencies, any framework:
