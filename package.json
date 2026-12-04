@@ -1,0 +1,29 @@
+{
+  "name": "webmcp-settle",
+  "version": "0.1.0",
+  "description": "Wait for a page's WebMCP tools to finish registering, and navigate single-page apps without answering early.",
+  "keywords": ["webmcp", "mcp", "model-context", "ai-agents", "navigator.modelContext", "browser-agents"],
+  "license": "MIT",
+  "author": "Craft Quantities (https://craftquantities.com)",
+  "homepage": "https://github.com/Axelima/webmcp-settle#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Axelima/webmcp-settle.git" },
+  "bugs": { "url": "https://github.com/Axelima/webmcp-settle/issues" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "probe", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": { "node": ">=20" }
+}
